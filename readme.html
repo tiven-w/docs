@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mintlify 文档仓库概览</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            color: #15803D;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(90deg, #16A34A, #07C983);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .stat-box {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            min-width: 150px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #16A34A;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .sections {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .section {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .section:hover {
+            transform: translateY(-5px);
+        }
+        
+        .section h2 {
+            color: #15803D;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #07C983;
+        }
+        
+        .file-list {
+            list-style: none;
+        }
+        
+        .file-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .file-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .file-list a {
+            color: #16A34A;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .file-list a:hover {
+            color: #07C983;
+            text-decoration: underline;
+        }
+        
+        .file-icon {
+            font-size: 1.2rem;
+        }
+        
+        .config-info {
+            background: #f8f9fa;
+            border-left: 4px solid #16A34A;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+        }
+        
+        .config-info code {
+            background: #e9ecef;
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .feature {
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 3px solid #07C983;
+        }
+        
+        .feature h4 {
+            color: #15803D;
+            margin-bottom: 0.5rem;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding: 2rem;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            .sections {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Mintlify 文档仓库概览</h1>
+            <p class="subtitle">这是一个基于 Mintlify 的现代化文档站点，使用 MDX 和 React 组件构建，支持实时预览和自动部署。</p>
+            
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">主要章节</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">12+</div>
+                    <div class="stat-label">文档页面</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">20+</div>
+                    <div class="stat-label">组件类型</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">AI 工具集成</div>
+                </div>
+            </div>
+        </header>
+        
+        <div class="sections">
+            <section class="section">
+                <h2>📁 项目结构</h2>
+                <ul class="file-list">
+                    <li><span class="file-icon">📄</span> <strong>docs.json</strong> - 主配置文件</li>
+                    <li><span class="file-icon">📄</span> <strong>index.mdx</strong> - 首页文档</li>
+                    <li><span class="file-icon">📄</span> <strong>development.mdx</strong> - 开发指南</li>
+                    <li><span class="file-icon">📁</span> <strong>ai-tools/</strong> - AI 工具配置</li>
+                    <li><span class="file-icon">📁</span> <strong>api-reference/</strong> - API 文档</li>
+                    <li><span class="file-icon">📁</span> <strong>essentials/</strong> - 基础教程</li>
+                </ul>
+                
+                <div class="config-info">
+                    <h4>主题配置</h4>
+                    <p>主色: <code>#16A34A</code> | 浅色: <code>#07C983</code> | 深色: <code>#15803D</code></p>
+                    <p>使用 Mint 主题，支持亮色/暗色模式</p>
+                </div>
+            </section>
+            
+            <section class="section">
+                <h2>🚀 核心功能</h2>
+                <div class="features">
+                    <div class="feature">
+                        <h4>📝 MDX 支持</h4>
+                        <p>在 Markdown 中直接使用 React 组件，创建交互式文档</p>
+                    </div>
+                    <div class="feature">
+                        <h4>🤖 AI 工具集成</h4>
+                        <p>支持 Cursor、Claude Code、Windsurf 等 AI 编程助手</p>
+                    </div>
+                    <div class="feature">
+                        <h4>🔧 实时预览</h4>
+                        <p>本地开发服务器，实时查看文档更改</p>
+                    </div>
+                    <div class="feature">
+                        <h4>📚 API 文档</h4>
+                        <p>支持 OpenAPI 规范和 MDX 组件两种方式</p>
+                    </div>
+                    <div class="feature">
+                        <h4>🎨 主题定制</h4>
+                        <p>完全可定制的颜色、布局和导航结构</p>
+                    </div>
+                    <div class="feature">
+                        <h4>🔗 智能链接</h4>
+                        <p>自动检测和验证文档中的链接</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="section">
+                <h2>🎯 文档组件</h2>
+                <ul class="file-list">
+                    <li><span class="file-icon">💡</span> <strong>Callout 组件</strong> - Note, Tip, Warning, Info, Check</li>
+                    <li><span class="file-icon">💻</span> <strong>代码组件</strong> - CodeGroup, RequestExample, ResponseExample</li>
+                    <li><span class="file-icon">📋</span> <strong>结构组件</strong> - Steps, Tabs, AccordionGroup</li>
+                    <li><span class="file-icon">🃏</span> <strong>卡片组件</strong> - Card, CardGroup, Columns</li>
+                    <li><span class="file-icon">🔧</span> <strong>API 组件</strong> - ParamField, ResponseField, Expandable</li>
+                    <li><span class="file-icon">🖼️</span> <strong>媒体组件</strong> - Frame, Tooltip, Update</li>
+                </ul>
+                
+                <div class="config-info">
+                    <h4>上下文菜单</h4>
+                    <p>支持复制、查看、ChatGPT、Claude、Perplexity、MCP、Cursor、VSCode 等工具</p>
+                </div>
+            </section>
+            
+            <section class="section">
+                <h2>🔗 导航结构</h2>
+                <h3>指南部分</h3>
+                <ul class="file-list">
+                    <li>入门指南 - index, quickstart, development</li>
+                    <li>自定义配置 - settings, navigation</li>
+                    <li>内容编写 - markdown, code, images, reusable-snippets</li>
+                    <li>AI 工具 - cursor, claude-code, windsurf</li>
+                </ul>
+                
+                <h3>API 参考</h3>
+                <ul class="file-list">
+                    <li>API 介绍 - introduction</li>
+                    <li>端点示例 - get, create, delete, webhook</li>
+                </ul>
+                
+                <div class="config-info">
+                    <h4>全局链接</h4>
+                    <p>文档: https://mintlify.com/docs | 博客: https://mintlify.com/blog</p>
+                </div>
+            </section>
+        </div>
+        
+        <section class="section">
+            <h2>⚙️ 开发指南</h2>
+            <div class="config-info">
+                <h4>安装和运行</h4>
+                <pre><code>npm i -g mint
+cd /workspace/docs
+mint dev</code></pre>
+                <p>访问 <code>http://localhost:3000</code> 查看本地预览</p>
+            </div>
+            
+            <div class="config-info">
+                <h4>验证链接</h4>
+                <pre><code>mint broken-links</code></pre>
+                <p>检测文档中的损坏链接</p>
+            </div>
+            
+            <div class="config-info">
+                <h4>自定义端口</h4>
+                <pre><code>mint dev --port 3333</code></pre>
+                <p>使用指定端口运行开发服务器</p>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2>🤖 AI 工具配置</h2>
+            <p>仓库包含完整的 Cursor 配置规则，支持:</p>
+            <ul class="file-list">
+                <li>📝 技术写作规则和最佳实践</li>
+                <li>🎨 Mintlify 组件使用指南</li>
+                <li>💻 代码示例质量标准</li>
+                <li>🔧 API 文档规范</li>
+                <li>♿ 可访问性要求</li>
+            </ul>
+            
+            <div class="config-info">
+                <h4>规则文件位置</h4>
+                <p><code>.cursor/rules.md</code> - 包含 2000+ 行的详细技术写作指南</p>
+            </div>
+        </section>
+        
+        <footer>
+            <p>📅 最后更新: 2024年</p>
+            <p>🔗 社交链接: X (Twitter) | GitHub | LinkedIn</p>
+            <p>📧 支持邮箱: hi@mintlify.com</p>
+            <p>💚 使用 Mintlify 构建 - 现代化的文档平台</p>
+        </footer>
+    </div>
+    
+    <script>
+        // 简单的交互效果
+        document.addEventListener('DOMContentLoaded', function() {
+            // 为所有链接添加点击动画
+            const links = document.querySelectorAll('a');
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    this.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        this.style.transform = '';
+                    }, 150);
+                });
+            });
+            
+            // 更新年份
+            const yearElement = document.querySelector('footer p:nth-child(1)');
+            const currentYear = new Date().getFullYear();
+            yearElement.textContent = `📅 最后更新: ${currentYear}年`;
+            
+            // 添加滚动动画
+            const sections = document.querySelectorAll('.section');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            sections.forEach(section => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(20px)';
+                section.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
